@@ -1,0 +1,7 @@
+THE 80'S WORK TRACKER V2.5 – PERSONAL EDITION
+1. Sao lưu JSON từ phiên bản cũ.
+2. Giải nén, đưa các tệp ở thư mục gốc lên repository GitHub công khai (không đưa dữ liệu chấm công hoặc sao lưu lên).
+3. Settings > Pages > Deploy from a branch > main > /(root) > Save.
+4. Mở đường dẫn HTTPS trên điện thoại. Android: Chrome > Thêm vào màn hình chính / Cài đặt. iPhone: Safari > Chia sẻ > Thêm vào MH chính.
+5. Đọc tuyên bố mục đích và chọn Đã hiểu – Tiếp tục. Tạo hồ sơ và nhập bản sao lưu JSON. Kiểm tra dữ liệu trước khi xóa bản cũ.
+Dữ liệu lưu trên trình duyệt/thiết bị, không tự đồng bộ. Đây không phải xác thực bảo mật hoặc hệ thống chấm công chính thức.

@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "The 80's Work Tracker",
+  "short_name": "80's Tracker",
+  "description": "Chấm công và lịch làm cá nhân – Created by Dien Le",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#193F2A",
+  "theme_color": "#193F2A",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
