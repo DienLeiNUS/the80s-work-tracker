@@ -1,4 +1,8 @@
 {
   "version": 1,
-  "enabled": false
+  "enabled": true,
+  "weekStart": "2026-11-30",
+  "revision": "2026-12-04T10:04:26.078Z",
+  "url": "https://docs.google.com/spreadsheets/d/1oycjZ5m9-Mnmoizexh5FF8_Oj0hSkX39NGTWms08-z0/edit",
+  "allowRoster": true
 }
